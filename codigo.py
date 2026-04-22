@@ -1,1 +1,1 @@
-nome = input ("digite seu nome")
+nome = input("digite seu nome")
